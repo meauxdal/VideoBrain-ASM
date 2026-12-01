@@ -2935,7 +2935,7 @@ A1ff7:          PI   A195a               ; 1ff7 28 19 5a
                 LR   A,KU                ; 1fff 00
 
 ; ---- Second chip: $3000-$3FFF
-; Disassembled from Sean Riddle's complete 8K dump of 2026-11-29 by
+; Disassembled from Sean Riddle's complete 8K dump (November 2026) by
 ; tools/disassemble_financier.py, in the format of the listing above.
 
 org $3000

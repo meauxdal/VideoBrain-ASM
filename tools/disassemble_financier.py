@@ -213,8 +213,8 @@ def main():
 
     out = list(lines)
     out += ['', SECTION_MARK,
-            '; Disassembled from Sean Riddle\'s complete 8K dump of '
-            '2026-11-29 by',
+            '; Disassembled from Sean Riddle\'s complete 8K dump '
+            '(November 2026) by',
             '; tools/disassemble_financier.py, in the format of the '
             'listing above.',
             '', 'org $3000', '']
