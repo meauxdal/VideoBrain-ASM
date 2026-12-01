@@ -10,7 +10,7 @@ Annotated disassembly and analysis tools for VideoBrain software.
 
 ## ASM collection
 
-[Historical listings and source](asm-collection/README.md), with added comments on Financier's missing ROM window, the RES1 bitmap routine, Expander I code matches and cartridge text.
+[Historical listings and source](asm-collection/README.md), with Financier completed from Sean Riddle's 8K dump ([generator](tools/disassemble_financier.py)) and added comments on the RES1 bitmap routine, Expander I code matches and cartridge text.
 
 ## Diagnostics
 
